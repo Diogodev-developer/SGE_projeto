@@ -1,4 +1,4 @@
-# Sistema de Gestão Escolar (SGE) — TCC Módulo I
+# Sistema de Gestão Escolar (SGE) 
 
 ## Estrutura do Projeto
 
@@ -35,30 +35,7 @@ src/main/java/
 | Scanner encapsulado       | Classe `Console` com validações              |
 | Singleton                 | `SistemaEscolar.getInstancia()`              |
 
-## Como Compilar e Executar
 
-### Terminal / CMD (JDK 11+)
-
-```bash
-# Entrar na pasta src/main/java
-cd src/main/java
-
-# Compilar todos os arquivos
-javac -d out model/*.java service/*.java ui/*.java Main.java
-
-# Executar
-java -cp out Main
-```
-
-### IntelliJ IDEA
-1. Abra o projeto (File → Open → pasta raiz)
-2. Marque `src/main/java` como Sources Root (botão direito → Mark as → Sources Root)
-3. Clique em Run na classe `Main`
-
-### Eclipse
-1. File → New → Java Project
-2. Remova o `src` padrão e adicione `src/main/java` como source folder
-3. Execute a classe `Main`
 
 ## Regras de Negócio
 
